@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>CONTPAQi Contabilidad | Dattasoft by Infoxpert</title>
+
+  <meta
+    name="description"
+    content="Optimiza la contabilidad de tu empresa con CONTPAQi Contabilidad. Automatiza procesos fiscales, genera reportes y cumple fácilmente con el SAT."
+  />
+
+  <!-- TAILWIND -->
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- FONTS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- LUCIDE -->
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+
+    *{
+      font-family:'Inter',sans-serif;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#F5F7FB;
+      color:#0F172A;
+      overflow-x:hidden;
+    }
+
+    .hero-bg{
+
+      background:
+      radial-gradient(circle at top right, rgba(37,99,235,.08), transparent 35%),
+      radial-gradient(circle at bottom left, rgba(37,99,235,.06), transparent 30%),
+      #ffffff;
+
+    }
+
+    .glow-card{
+
+      background:rgba(255,255,255,.75);
+
+      backdrop-filter:blur(18px);
+
+      border:1px solid rgba(255,255,255,.8);
+
+      box-shadow:
+      0 20px 60px rgba(15,23,42,.08);
+
+    }
+
+    .service-card{
+
+      transition:.35s ease;
+
+      background:white;
+
+      border:1px solid #E2E8F0;
+
+      box-shadow:
+      0 10px 30px rgba(15,23,42,.04);
+
+      cursor:pointer;
+
+    }
+
+    .service-card:hover{
+
+      transform:translateY(-8px);
+      scale:1.02;
+
+      box-shadow:
+      0 20px 50px rgba(37,99,235,.12);
+
+
+    }
+
+    .glow-button{
+
+      box-shadow:
+      0 15px 40px rgba(37,99,235,.25);
+
+    }
+
+    .mini-pill{
+
+      background:white;
+
+      border:1px solid #E2E8F0;
+
+      box-shadow:
+      0 8px 20px rgba(15,23,42,.04);
+
+    }
+
+  </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2271540090257690');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2271540090257690&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<script
+  type="text/javascript"
+  id="hs-script-loader"
+  async
+  defer
+  src="//js.hs-scripts.com/51562689.js">
+</script>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero-bg relative overflow-hidden">
+
+  <!-- NAVBAR -->
+
+  <header>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+      <div class="h-24 flex items-center justify-between">
+
+        <!-- LOGO -->
+
+       <a href="index.html" class="block">
+
+  <img
+    src="logo-dattasoft.png"
+    alt="Dattasoft by Infoxpert"
+    class="h-14 w-auto transition hover:opacity-90"
+  >
+
+</a>
+
+        <!-- MENU -->
+
+        <nav class="hidden lg:flex items-center gap-10 text-sm font-semibold text-slate-700">
+
+          <a href="#beneficios" class="hover:text-blue-600 transition">
+            Beneficios
+          </a>
+
+          <a href="#funciones" class="hover:text-blue-600 transition">
+            Funciones
+          </a>
+
+          <a href="#contacto" class="hover:text-blue-600 transition">
+            Contacto
+          </a>
+
+        </nav>
+
+        <!-- BUTTON -->
+
+        <a
+          href="#contacto"
+          class="bg-blue-600 hover:bg-blue-500 transition text-white px-7 py-4 rounded-2xl text-sm font-bold glow-button"
+        >
+          Solicitar demo
+        </a>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- CONTENT -->
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 pt-8 pb-24">
+
+    <div class="grid lg:grid-cols-2 gap-16 items-start">
+
+      <!-- LEFT -->
+
+      <div>
+
+        <!-- BADGE -->
+
+       <div class="-mt-8">
+
+     <img
+      src="contabilidad.png"
+      alt="Contabilidad"
+      class="h-16 lg:h-20 w-auto"
+    >
+
+  </div>
+
+
+
+
+        <!-- TITLE -->
+
+        <h1 class="mt-10 text-5xl lg:text-7xl font-black tracking-[-0.04em] leading-[1] text-slate-900">
+
+          Automatiza la contabilidad de tu empresa con
+          <span class="text-blue-600">
+            CONTPAQi® Contabilidad
+          </span>
+
+        </h1>
+
+        <!-- TEXT -->
+
+        <p class="mt-8 text-xl text-slate-600 leading-relaxed max-w-2xl">
+
+          Controla pólizas, CFDI, reportes financieros y cumplimiento fiscal desde una sola plataforma diseñada para empresas modernas.
+
+        </p>
+
+        <!-- PILLS -->
+
+        <div class="mt-10 flex flex-wrap gap-4">
+
+         
+        </div>
+
+        <!-- BUTTONS -->
+
+        <div class="mt-0 flex flex-col sm:flex-row gap-5">
+
+          <a
+            href="#contacto"
+            class="bg-blue-600 hover:bg-blue-500 transition text-white px-8 py-5 rounded-2xl font-bold text-center glow-button"
+          >
+            Solicitar asesoría
+          </a>
+
+          <a
+            href="https://wa.me/529999999999"
+            target="_blank"
+            class="bg-green-500 hover:bg-green-400 transition text-white px-8 py-5 rounded-2xl font-bold text-center"
+          >
+            WhatsApp
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+
+      <div>
+
+        <div class="glow-card rounded-[36px] p-8 mt-10">
+
+          <!-- TOP -->
+
+          <div class="flex items-center justify-between">
+
+            <div>
+
+              <p class="text-sm text-slate-500 font-medium">
+
+                Dashboard financiero
+
+              </p>
+
+              <h3 class="mt-1 text-2xl font-black text-slate-900">
+
+                Contabilidad Inteligente
+
+              </h3>
+
+            </div>
+
+            <div class="w-14 h-14 rounded-2xl bg-blue-600 flex items-center justify-center text-white shadow-xl">
+
+              <i data-lucide="calculator"></i>
+
+            </div>
+
+          </div>
+
+          <!-- GRAPH -->
+
+          <div class="mt-8 rounded-3xl bg-gradient-to-br from-[#08163F] to-[#12308A] p-8 text-white">
+
+            <div class="flex items-end justify-between">
+
+              <div>
+
+                <p class="text-blue-200 text-sm">
+
+                  Productividad
+
+                </p>
+
+                <h4 class="mt-2 text-5xl font-black">
+
+                  98%
+
+                </h4>
+
+              </div>
+
+              <div class="text-right">
+
+                <p class="text-blue-200 text-sm">
+
+                  Automatización
+
+                </p>
+
+                <h4 class="mt-2 text-3xl font-bold">
+
+                  +65%
+                </h4>
+
+              </div>
+
+            </div>
+
+            <!-- BARS -->
+
+            <div class="mt-10 flex items-end gap-4 h-44">
+
+              <div class="bg-blue-300/40 rounded-t-2xl w-full h-16"></div>
+              <div class="bg-blue-300/50 rounded-t-2xl w-full h-24"></div>
+              <div class="bg-blue-300/60 rounded-t-2xl w-full h-20"></div>
+              <div class="bg-blue-300/70 rounded-t-2xl w-full h-32"></div>
+              <div class="bg-blue-300 rounded-t-2xl w-full h-40"></div>
+
+            </div>
+
+          </div>
+
+          <!-- FEATURES -->
+
+          <div class="mt-8 grid grid-cols-2 gap-4">
+
+            <div class="bg-slate-50 rounded-2xl p-5">
+
+              <p class="text-sm text-slate-500">
+
+                Pólizas automáticas
+
+              </p>
+
+              <h4 class="mt-2 font-bold text-slate-900">
+
+                CFDI conectado
+              </h4>
+
+            </div>
+
+            <div class="bg-slate-50 rounded-2xl p-5">
+
+              <p class="text-sm text-slate-500">
+
+                SAT
+
+              </p>
+
+              <h4 class="mt-2 font-bold text-slate-900">
+
+                Cumplimiento fiscal
+              </h4>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- BENEFICIOS -->
+ <div class="mb-18 flex justify-center">
+
+  <img
+    src="platino.png"
+    alt="Distribuidor Platino CONTPAQi"
+    class="h-36 w-auto object-contain drop-shadow-xl"
+  >
+
+</div>
+
+<section id="beneficios" class="py-4">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="text-center max-w-3xl mx-auto">
+
+      <span class="text-blue-700 font-bold uppercase tracking-wide">
+
+        Beneficios
+
+      </span>
+
+      <h2 class="mt-5 text-5xl font-black tracking-[-0.03em] text-slate-900">
+
+        Simplifica la operación contable de tu empresa
+
+      </h2>
+
+    </div>
+
+    <div class="mt-16 grid md:grid-cols-2 xl:grid-cols-4 gap-8">
+
+      <!-- CARD -->
+
+      <div class="service-card rounded-[32px] p-8">
+
+        <div class="w-16 h-16 rounded-2xl bg-blue-600 flex items-center justify-center text-white">
+
+          <i data-lucide="file-text"></i>
+
+        </div>
+
+        <h3 class="mt-8 text-2xl font-black">
+
+          CFDI Integrado
+
+        </h3>
+
+        <p class="mt-4 text-slate-600 leading-relaxed">
+
+          Relaciona automáticamente XML y pólizas contables.
+
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+
+      <div class="service-card rounded-[32px] p-8">
+
+        <div class="w-16 h-16 rounded-2xl bg-blue-600 flex items-center justify-center text-white">
+
+          <i data-lucide="building-2"></i>
+
+        </div>
+
+        <h3 class="mt-8 text-2xl font-black">
+
+          Multiempresa
+
+        </h3>
+
+        <p class="mt-4 text-slate-600 leading-relaxed">
+
+          Administra varias razones sociales desde una sola plataforma.
+
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+
+      <div class="service-card rounded-[32px] p-8">
+
+        <div class="w-16 h-16 rounded-2xl bg-blue-600 flex items-center justify-center text-white">
+
+          <i data-lucide="bar-chart-3"></i>
+
+        </div>
+
+        <h3 class="mt-8 text-2xl font-black">
+
+          Reportes
+
+        </h3>
+
+        <p class="mt-4 text-slate-600 leading-relaxed">
+
+          Visualiza información financiera en tiempo real.
+
+        </p>
+
+      </div>
+
+      <!-- CARD -->
+
+      <div class="service-card rounded-[32px] p-8">
+
+        <div class="w-16 h-16 rounded-2xl bg-blue-600 flex items-center justify-center text-white">
+
+          <i data-lucide="shield-check"></i>
+
+        </div>
+
+        <h3 class="mt-8 text-2xl font-black">
+
+          Cumplimiento SAT
+
+        </h3>
+
+        <p class="mt-4 text-slate-600 leading-relaxed">
+
+          Mantén tus procesos alineados con normativas fiscales.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contacto" class="pb-28">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="bg-gradient-to-r from-[#08163F] to-[#12308A] rounded-[40px] p-10 lg:p-16 text-white relative overflow-hidden">
+
+      <!-- BADGE -->
+
+      <div class="absolute top-10 right-10 hidden lg:block">
+
+  
+
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+        <!-- LEFT -->
+
+        <div>
+
+          <span class="text-blue-300 font-bold uppercase tracking-wide">
+
+            Asesoría especializada
+
+          </span>
+
+          <h2 class="mt-5 text-5xl font-black tracking-[-0.03em] leading-[1.05]">
+
+            Solicita una demostración de CONTPAQi® Contabilidad
+
+          </h2>
+
+          <p class="mt-7 text-xl text-blue-100 leading-relaxed">
+
+            Uno de nuestros especialistas te ayudará a encontrar la solución ideal para tu empresa.
+
+          </p>
+
+        </div>
+
+        <!-- FORM -->
+
+        <div>
+
+          <div class="bg-white rounded-[32px] p-8">
+
+            <form id="contabilidadForm" class="space-y-5">
+
+              <input
+                type="text"
+                name="firstname"
+                placeholder="Nombre completo"
+                class="w-full h-14 rounded-2xl border border-slate-200 px-5"
+              >
+
+              <input
+                type="email"
+                name="email"
+                placeholder="Correo electrónico"
+                class="w-full h-14 rounded-2xl border border-slate-200 px-5"
+              >
+
+              <input
+                type="tel"
+                name="phone"
+                placeholder="Teléfono"
+                class="w-full h-14 rounded-2xl border border-slate-200 px-5"
+              >
+
+              <input
+                type="text"
+                name="company"
+                placeholder="Empresa"
+                class="w-full h-14 rounded-2xl border border-slate-200 px-5"
+              >
+
+              <button
+                type="submit"
+                class="w-full h-16 rounded-2xl bg-blue-600 hover:bg-blue-500 transition text-white font-bold text-lg glow-button"
+              >
+                Solicitar información
+              </button>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="bg-[#020B2D] text-white">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-10">
+
+    <div class="flex flex-col lg:flex-row items-center justify-between gap-5">
+
+      <p class="text-blue-100">
+
+        © 2025 Dattasoft by Infoxpert
+
+      </p>
+
+      <div class="flex flex-wrap items-center gap-6 text-blue-100">
+
+  <a
+    href="#"
+    class="hover:text-white transition"
+  >
+    Aviso de privacidad
+  </a>
+
+  <a
+    href="#contacto"
+    class="hover:text-white transition"
+  >
+    Contacto
+  </a>
+
+  <a
+    href="https://www.facebook.com/dattasoft.infoxpert"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="hover:text-white transition font-medium"
+  >
+    Facebook
+  </a>
+
+  <a
+    href="https://www.instagram.com/dattasoft.infoxpert/"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="hover:text-white transition font-medium"
+  >
+    Instagram
+  </a>
+
+</div>
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+
+<a
+  href="https://wa.me/529999999999"
+  target="_blank"
+  class="fixed bottom-6 right-6 z-50 group"
+>
+
+  <div class="absolute inset-0 rounded-full bg-green-500 animate-ping opacity-20"></div>
+
+  <div class="relative w-16 h-16 rounded-full bg-green-500 hover:bg-green-400 transition shadow-2xl shadow-green-500/30 flex items-center justify-center">
+
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="30"
+      height="30"
+      fill="white"
+      viewBox="0 0 24 24"
+    >
+
+      <path d="M20.52 3.48A11.91 11.91 0 0012.07 0C5.5 0 .15 5.34.15 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.92 11.92 0 005.79 1.48h.01c6.57 0 11.92-5.34 11.92-11.91 0-3.18-1.24-6.17-3.48-8.44zm-8.45 18.3h-.01a9.9 9.9 0 01-5.04-1.38l-.36-.21-3.73.98 1-3.63-.24-.37a9.86 9.86 0 01-1.52-5.25c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.85 9.85 0 012.9 7c0 5.48-4.45 9.93-9.94 9.93zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.66.15-.2.3-.76.97-.93 1.17-.17.2-.35.22-.65.08-.3-.15-1.25-.46-2.38-1.46-.88-.79-1.47-1.77-1.64-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.08-.15-.66-1.6-.9-2.2-.24-.58-.48-.5-.66-.5h-.56c-.2 0-.52.08-.8.37-.27.3-1.05 1.03-1.05 2.5s1.08 2.88 1.23 3.08c.15.2 2.13 3.26 5.17 4.57.72.31 1.28.5 1.72.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+
+    </svg>
+
+  </div>
+
+</a>
+
+<!-- SCRIPTS -->
+
+<script>
+
+  lucide.createIcons();
+
+</script>
+<script>
+
+document
+.getElementById('contabilidadForm')
+.addEventListener('submit', async function(e){
+
+  e.preventDefault();
+
+  const form = e.target;
+
+  const data = {
+    fields: [
+      {
+        name: "firstname",
+        value: form.querySelector('[name="firstname"]').value
+      },
+      {
+        name: "company",
+        value: form.querySelector('[name="company"]').value
+      },
+      {
+        name: "email",
+        value: form.querySelector('[name="email"]').value
+      },
+      {
+        name: "phone",
+        value: form.querySelector('[name="phone"]').value
+      },
+      {
+        name: "producto_interes",
+        value: "CONTPAQi Contabilidad"
+      },
+      {
+        name: "pagina_origen",
+        value: window.location.href
+      }
+    ]
+  };
+
+  try {
+
+    const response = await fetch(
+      "https://api.hsforms.com/submissions/v3/integration/submit/51562689/b89aa0ba-afe9-4fdf-bf2c-5425f853c17c",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(data)
+      }
+    );
+
+    if(response.ok){
+
+      alert("Gracias. Hemos recibido tu información y un asesor se pondrá en contacto contigo.");
+
+      form.reset();
+
+    } else {
+
+      alert("Ocurrió un error. Por favor intenta nuevamente.");
+
+    }
+
+  } catch(error){
+
+    console.error(error);
+
+    alert("Ocurrió un error al enviar el formulario.");
+
+  }
+
+});
+
+</script>
+</body>
+</html>
