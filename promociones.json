@@ -1,0 +1,42 @@
+[
+  {
+    "id": "implementacion-inicial",
+    "badge": "SIN COSTO",
+    "badgeColor": "bg-blue-600",
+    "icon": "gift",
+    "titulo": "Implementación Inicial",
+    "descripcion": "Comienza a utilizar tu sistema CONTPAQi® con una implementación guiada por nuestros especialistas.",
+    "cta": "Solicitar promoción",
+    "link": "#contacto"
+  },
+  {
+    "id": "capacitacion",
+    "badge": "INCLUIDA",
+    "badgeColor": "bg-green-600",
+    "icon": "graduation-cap",
+    "titulo": "Capacitación",
+    "descripcion": "Aprende a utilizar tu software con una sesión inicial impartida por consultores certificados.",
+    "cta": "Más información",
+    "link": "#contacto"
+  },
+  {
+    "id": "descuento-20",
+    "badge": "PERSONALIZADA",
+    "badgeColor": "bg-amber-500",
+    "icon": "messages-square",
+    "titulo": "20% de descuento",
+    "descripcion": "En la compra paquetes nuevos con licenciamiento anual*",
+    "cta": "Hablar con un asesor",
+    "link": "#contacto"
+  },
+  {
+    "id": "descuento-15",
+    "badge": "EXCLUSIVO",
+    "badgeColor": "bg-purple-600",
+    "icon": "database",
+    "titulo": "15% de descuento",
+    "descripcion": "Al adquirir CONTPAQi® Múltiple Suite Anual con nosotros al adquirir 2 o más sistemas",
+    "cta": "Obtener descuento",
+    "link": "#contacto"
+  }
+]
