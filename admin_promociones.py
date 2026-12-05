@@ -55,10 +55,16 @@ def pedir(campo, actual=None, opciones=None):
     sufijo = f" [{actual}]" if actual else ""
     if opciones:
         print(f"   Opciones: {', '.join(opciones)}")
-    valor = input(f"{campo}{sufijo}: ").strip()
-    if not valor and actual is not None:
-        return actual
-    return valor
+    while True:
+        valor = input(f"{campo}{sufijo}: ").strip()
+        if not valor and actual is not None:
+            valor = actual
+        if not valor:
+            print("   Este campo es obligatorio.")
+        elif opciones and valor not in opciones:
+            print(f"   Valor no válido. Usa uno de: {', '.join(opciones)}")
+        else:
+            return valor
 
 
 def agregar():

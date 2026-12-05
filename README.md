@@ -32,7 +32,7 @@ Esto abre un menú interactivo:
 - **3. Editar promoción** — pide el `id` de la promoción a modificar y permite actualizar cualquier campo. Deja el campo en blanco para conservar el valor actual.
 - **4. Eliminar promoción** — pide el `id` y confirma antes de borrar.
 
-El script valida que cada promoción tenga los 8 campos requeridos antes de guardar, para no romper el JSON que consume `index.html`.
+El script valida que cada promoción tenga los 8 campos requeridos antes de guardar, para no romper el JSON que consume `index.html`. Además, al capturar no acepta campos vacíos y solo acepta los colores de badge listados abajo; si el valor no es válido, vuelve a preguntar.
 
 ### Estructura de `promociones.json`
 
