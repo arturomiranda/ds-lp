@@ -1003,30 +1003,31 @@ src="https://www.facebook.com/tr?id=2271540090257690&ev=PageView&noscript=1"
               </div>
 
               <select
+                name="producto_interes"
                 class="w-full h-14 rounded-2xl border border-slate-200 px-5"
               >
 
-                <option>
+                <option value="">
                   Solución de interés
                 </option>
 
-                <option>
+                <option value="CONTPAQi Contabilidad">
                   Contabilidad
                 </option>
 
-                <option>
+                <option value="CONTPAQi Nóminas">
                   Nóminas
                 </option>
 
-                <option>
+                <option value="CONTPAQi Comercial Premium">
                   Administrativo
                 </option>
 
-                <option>
+                <option value="CONTPAQi Factura Electronica">
                   Facturación
                 </option>
 
-                <option>
+                <option value="Otro">
                   Otro
                 </option>
 
@@ -1258,7 +1259,7 @@ document
       },
       {
         name: "producto_interes",
-        value: "CONTPAQi Index"
+        value: form.querySelector('[name="producto_interes"]').value || "CONTPAQi Index"
       },
       {
         name: "pagina_origen",
